@@ -1,11 +1,9 @@
 # The Last Piece MOMO
 
-Windows desktop build. This repository includes the downloadable desktop package as `desktop.zip`.
+Windows 64-bit release.
 
-## Run it
+1. Download desktop.zip using Git LFS.
+2. Extract the whole archive.
+3. Run desktop/THE LAST PIECE MOMO.exe.
 
-1. Clone this repository with Git LFS installed so the full `desktop.zip` downloads.
-2. Extract `desktop.zip`.
-3. Open `desktop/THE LAST PIECE MOMO.exe`.
-
-Keep the `.pck` file and the `libterrabrush` DLL beside the `.exe` after extracting.
+Keep the .pck and libterrabrush DLL alongside the executable.
