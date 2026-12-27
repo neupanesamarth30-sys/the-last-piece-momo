@@ -1,9 +1,13 @@
-# The Last Piece MOMO
+# THE LAST PIECE MOMO
 
-Windows 64-bit release.
+## Play on Windows
 
-1. Download desktop.zip using Git LFS.
-2. Extract the whole archive.
-3. Run desktop/THE LAST PIECE MOMO.exe.
+[Download the playable Windows ZIP](https://github.com/neupanesamarth30-sys/the-last-piece-momo/raw/refs/heads/main/desktop.zip)
 
-Keep the .pck and libterrabrush DLL alongside the executable.
+1. Download desktop.zip using the link above.
+2. Extract the entire ZIP using Extract All.
+3. Open the desktop folder and run THE LAST PIECE MOMO.exe.
+
+Keep the .pck and libterrabrush DLL beside the executable.
+
+GitHub's green Code > Download ZIP downloads the repository source archive. It may contain a small Git LFS pointer instead of the game. Use the playable download above.
